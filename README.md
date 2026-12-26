@@ -2,7 +2,7 @@
 
 **Live Dashboard:** [Add your Power BI / Looker Studio / Tableau Public / Streamlit link]  
 **Full Report:** `zippto_report.pdf` 
-**CFO Memo (1-page):** `report/m6_cfo_memo.pdf`
+**CFO Memo (1-page):** [`report/m6_cfo_memo.pdf`](https://docs.google.com/document/d/1RI4VwJ6jNJoFqIjZzS9UI4mhN-NPAl_gwRdh6iZBvmY/edit?usp=sharing)
 
 ## Executive Summary
 * **Decision:** [Keep / Pause / Modify night delivery in selected cities]
