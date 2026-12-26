@@ -1,13 +1,13 @@
 # Zippto Night Owl: Late-Night Delivery Analysis
 
 **Live Dashboard:** [Add your Power BI / Looker Studio / Tableau Public / Streamlit link]  
-**Full Report:** [Add your public Google Doc or `report/zippto_report.pdf` link]  
+**Full Report:** `zippto_report.pdf` 
 **CFO Memo (1-page):** `report/m6_cfo_memo.pdf`
 
 ## Executive Summary
 * **Decision:** [Keep / Pause / Modify night delivery in selected cities]
-* **Night Contribution Margin/Order:** ₹[X.XX] (vs. Day: ₹[Y.YY])
-* **Experiment Lift (Free Delivery vs. Control):** [+Z.Z]% night orders/user (p = [value])
+* **Night Contribution Margin/Order:** ₹ -21.52 (vs. Day: ₹ 97.17)
+* **Experiment Lift (Free Delivery vs. Control):** 14.85% night orders/user (p = 0.3389)
 
 ## Project Structure
 * **M1 (Data Quality):** `notebooks/01_m1_data_cleaning.ipynb`
